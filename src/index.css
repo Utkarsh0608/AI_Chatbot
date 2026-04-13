@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .prose pre {
+    @apply bg-gray-900 text-gray-100 p-4 rounded-xl overflow-x-auto my-3;
+  }
+  
+  .prose code {
+    @apply bg-gray-200 text-blue-600 px-1 py-0.5 rounded text-sm font-mono;
+  }
+
+  .prose pre code {
+    @apply bg-transparent text-gray-100 p-0;
+  }
+
+  .prose p {
+    @apply mb-3 last:mb-0 leading-relaxed;
+  }
+
+  .prose ul, .prose ol {
+    @apply ml-4 mb-3;
+  }
+
+  .prose li {
+    @apply mb-1;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    75% { transform: translateX(4px); }
+  }
+
+  .animate-shake {
+    animation: shake 0.4s ease-in-out;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-blue-200 rounded-full hover:bg-blue-300 transition-colors;
+}
